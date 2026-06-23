@@ -1,0 +1,6 @@
+{
+  "name": "Creative Practice Companion",
+  "description": "A daily creative training app designed to help artists and designers build consistent habits, bypass decision fatigue, generate structured drawing prompts and creative exercises, create/edit prompt-based images using Gemini AI, and track their progress through a visual living library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
